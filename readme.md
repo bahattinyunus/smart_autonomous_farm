@@ -117,3 +117,7 @@ Sorularınız veya önerileriniz için:
 <p align="center">
   <i>Geleceğin tarımı, bugünün teknolojisiyle. 🌱</i>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
